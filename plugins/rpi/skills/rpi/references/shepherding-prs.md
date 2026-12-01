@@ -16,7 +16,7 @@ For each open PR, in order:
 8. **Answer factual questions** from reviewers when the code shows the answer, such as the format of an id. Leave product and scope questions for the user.
 9. **Push once per tick.** Batch every fix into one push.
 10. **Add `e2e:run` if you pushed after an approval,** so the e2e checks run on the new head. Add it once; don't remove and re-add it.
-11. **Keep the PR current.** Make sure the title, ticket link, description, and evidence (screenshots, output) still match the head.
+11. **Keep the PR current.** Make sure the title, ticket link, description, and evidence (screenshots, output) still match the head. The description shows what the code does now, not a history of how it got there.
 12. **Keep auto-merge on.** If a push turned it off, turn it back on once this tick's checks pass. After review fixes, follow Push Fixes in `review-comments.md` instead.
 13. **Look for anything else** that blocks the merge and that you can do alone, and do it.
 

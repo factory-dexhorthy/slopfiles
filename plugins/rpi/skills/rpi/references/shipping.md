@@ -90,6 +90,7 @@ Polish the work:
 - Simplify: review your complete body of work and try to simplify it. Remove code that is now dead, simplify code that can now be simpler, reuse code that makes sense to share, and find leftovers from earlier attempts. Never change code that has already merged.
 - Make every new or changed comment follow prose.md.
 - Read the oxlint rules in a local clone of K-Mistele/anti-slop and apply them to the code you just wrote.
+- Reread the PR description against the diff. Where scope grew or the approach changed, update its show-me views and notes to match, a line or two each. Don't log what changed or when.
 - Check test clarity: no unexplained numbers or strings, helpers take named fields, each test reads top to bottom as "given X, expect Y", and expected values are written out, never computed with the code under test.
 Push once, then report back with the new head SHA.
 ```
