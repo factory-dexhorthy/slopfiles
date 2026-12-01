@@ -28,7 +28,7 @@ Apply the feedback as `decisions.md` describes: change the decision it targets a
 
 Edit the PRD in place so it describes the current agreed solution. Keep its original path and metadata, updating `repos` as needed. Reflect changes in the problem, success, solution, and scope where relevant.
 
-Use headers that state the main point and keep paragraphs short. For visual decisions, update the focused HTML mockups and their local links beside the explanation.
+Use headers that state the main point and keep paragraphs short. For visual decisions, update the focused HTML mockups and their local links beside the explanation, or the inline `<droid-visualization>` mockups in a shared doc.
 
 After applying feedback, name the first decision the user hasn't reviewed and hand control back to the user.
 

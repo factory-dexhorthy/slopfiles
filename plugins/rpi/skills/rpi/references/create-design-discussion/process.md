@@ -42,7 +42,7 @@ In the main conversation, ask the user to read **Design** from the top and give 
 
 Apply each piece of feedback as `decisions.md` describes: change the decision it targets and any later ones that depend on it, and treat earlier ones as approved. Rework the other sections in place to match. Then name the first decision the user hasn't reviewed.
 
-For visual choices, save a focused HTML mockup or diagram beside the document and provide an ordinary local link. Match the project's visual conventions and use real labels.
+For visual choices, save a focused HTML mockup or diagram beside the document and provide an ordinary local link. Match the project's visual conventions and use real labels. In a shared doc, put mockups and complex diagrams inline as `<droid-visualization>` blocks instead, as in Share the Documents in `planning-infra.md`.
 
 ## 6. Read the Appropriate Final-Answer Template
 

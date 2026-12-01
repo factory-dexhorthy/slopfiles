@@ -34,7 +34,7 @@ Write every product decision under **Solution Details**, following `decisions.md
 
 Ask the user to read **Solution Details** from the top and give feedback on any decision. Apply each piece of feedback as `decisions.md` describes, and rework **Solution** and **Scope** to match. Keep revising until the document says what the user wants.
 
-For UI choices, save focused `mockup-<description>.html` files in the task directory. Match the user's product, use realistic labels, and link each mockup beside its explanation in the document and conversation. Update mockups as decisions change.
+For UI choices, save focused `mockup-<description>.html` files in the task directory. Match the user's product, use realistic labels, and link each mockup beside its explanation in the document and conversation. Update mockups as decisions change. In a shared doc, put each mockup inline as a `<droid-visualization>` block instead, as in Share the Documents in `planning-infra.md`.
 
 For technical questions about schemas, storage, or code structure, record them under **Deferred to TDD** and return to product behavior.
 

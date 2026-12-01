@@ -28,7 +28,7 @@ Apply the feedback as `decisions.md` describes: change the decision it targets a
 
 Rework the affected sections in place, expressing current behavior and the change within **System Design** and the in-code structure within **Program Design**. Preserve the path and metadata, updating `repos` as needed.
 
-Use headers that state the finding or agreed behavior, short paragraphs, and visuals beside their explanations. Keep linked HTML diagrams and patterns current. With the user's agreement, update the PRD and mockups when technical choices change product behavior.
+Use headers that state the finding or agreed behavior, short paragraphs, and visuals beside their explanations. Keep linked HTML diagrams, inline `<droid-visualization>` diagrams, and patterns current. With the user's agreement, update the PRD and mockups when technical choices change product behavior.
 
 ## 6. Continue or Review the Design
 

@@ -24,7 +24,7 @@ Use Mermaid for data flow, control flow, and sequences. Show the contracts that 
 
 Write every system-design decision following `decisions.md`, starting at D1. Ask the user to read **System Design** from the top and give feedback on any decision. Apply feedback as `decisions.md` describes, keeping the prose and diagrams a coherent description of the architecture.
 
-When a diagram needs more room, save a focused `diagram-<description>.html` file in the task directory and link it beside its explanation. Use the project's visual conventions and real labels.
+When a diagram needs more room, save a focused `diagram-<description>.html` file in the task directory and link it beside its explanation. Use the project's visual conventions and real labels. In a shared doc, draw a complex diagram inline as a `<droid-visualization>` block instead, as in Share the Documents in `planning-infra.md`.
 
 ## 4. Get System Design Approval
 

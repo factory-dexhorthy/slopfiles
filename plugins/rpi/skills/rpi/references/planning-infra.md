@@ -6,6 +6,8 @@ Where the workflow documents live when several agents or machines work on one ta
 
 When several agents or machines work on one task, keep the workflow documents in the shared docs folder.
 
+Shared docs in Droid render `<droid-visualization>` blocks. In a shared doc, put mockups and complex diagrams inline as `<droid-visualization>` blocks instead of linked HTML files. If you have the `visualize` skill, follow it. Otherwise, write the tag raw, not in a code fence, around one root element with an `id`, take every color from the `--vis-*` theme variables, and load nothing from the network.
+
 ## Use the Design System
 
 Build every published page on the org's design system from the start. Before you write any HTML, read the hosting tool's skill or docs and the design system's tokens: colors, fonts, and logos. Don't invent a palette, and don't restyle generic HTML afterwards.
