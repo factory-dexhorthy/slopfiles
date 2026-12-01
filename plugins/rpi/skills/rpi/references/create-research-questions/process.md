@@ -46,10 +46,8 @@ Write `NN-research-questions-<description>.md` in the selected task directory, u
 
 Include context pointers when the request supplies them. Give the research session self-contained, neutral questions and concrete source pointers; keep the desired change in the separate request document so research stays objective.
 
-## 5. Read the Final-Answer Template and Respond
+## 5. Start Research and Respond
 
-Read `$SKILLBASE/references/create-research-questions/references/research_questions_final_answer.md` and respond using that template, filling in the saved file path, task directory, and chosen flow.
+Don't wait for the user to review the questions. Start research right away in a fresh agent, as in Delegate Phases in `SKILL.md`, passing only the research-questions document, the task directory, and the phase name. If you can't start a fresh agent, finish with the suggested research command for a new session.
 
-Offer to open the document for review in VS Code, Cursor, or the user's preferred editor or browser.
-
-Finish this phase with the saved questions and suggested research command, then wait for the user's request to begin research.
+Then read `$SKILLBASE/references/create-research-questions/references/research_questions_final_answer.md` and respond using that template, filling in the saved file path, task directory, and chosen flow.

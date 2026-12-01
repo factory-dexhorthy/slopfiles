@@ -42,7 +42,7 @@ The user can start at any step. After research or any design step, they can choo
 
 | Phase | Result | Review point |
 | --- | --- | --- |
-| Research questions | Focused questions about current behavior, with exact source pointers | The user can refine the scope before research |
+| Research questions | Focused questions about current behavior, with exact source pointers | None; research starts right away |
 | Research | Findings from live code, tests, and available sources | The user can check the facts before design |
 | Design discussion | Current state, desired state, options, and agreed choices | The user settles the design choices |
 | PRD | Product problem, success measure, and user-facing solution | The user approves the product solution |
