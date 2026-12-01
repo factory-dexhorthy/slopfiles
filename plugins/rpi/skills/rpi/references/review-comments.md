@@ -63,3 +63,8 @@ Tell the owning agent to:
 - Reply on each fixed thread with the commit that fixes it, and resolve it.
 - Update the PR description and screenshots if anything visible changed.
 - Leave auto-merge off and report back with the new head SHA and the check results. Run a risk check on just the new changes before auto-merge goes back on.
+
+## Post Replies
+
+- Write each reply to a file, then post it with `gh api repos/<owner>/<repo>/pulls/<n>/comments/<comment-id>/replies -F body=@reply.md`. Use `-F`, which reads `@file`. `-f` posts the text as typed, so `-f body=@-` posts `@-`.
+- After posting, read the reply back and check that it starts with `<sub>Written by`. If it doesn't, edit that reply with `gh api -X PATCH repos/<owner>/<repo>/pulls/comments/<reply-id> -F body=@reply.md` instead of posting another.
