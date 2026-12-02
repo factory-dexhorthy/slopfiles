@@ -11,7 +11,7 @@ repos:
 
 ## System Design
 
-<Draft first. Explain cross-component behavior and how it changes from today's system. Place diagrams, contracts, message shapes, and schemas beside the explanation.>
+<Explain cross-component behavior and how it changes from today's system. Place diagrams, contracts, message shapes, and schemas beside the explanation.>
 
 ### D1. <What the system will do, stated as the result>
 
@@ -28,7 +28,7 @@ repos:
 
 ## Program Design
 
-<Draft after system design approval. Show the in-code shape with call trees, component trees, file-tree changes, dependency-injection maps, signatures, and pseudocode. Keep the views selective.>
+<Show the in-code shape with call trees, component trees, file-tree changes, dependency-injection maps, signatures, and pseudocode. Keep the views selective.>
 
 ### D<N>. <What the code will look like, stated as the result>
 

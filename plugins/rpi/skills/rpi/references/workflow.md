@@ -46,7 +46,7 @@ The user can start at any step. After research or any design step, they can choo
 | Research | Findings from live code, tests, and available sources | The user can check the facts before design |
 | Design discussion | Current state, desired state, options, and agreed choices | The user settles the design choices |
 | PRD | Product problem, success measure, and user-facing solution | The user approves the product solution |
-| TDD | How components interact, then the shape of the code and tests | The user approves system design, then program design |
+| TDD | How components interact, then the shape of the code and tests | The user approves the system and program design |
 | Outline | Ordered phases, each with a testable result, affected files, and checks | The user reviews the scope and phase order |
 | Implementation | Code and tests based on the agreed documents | Checks and user testing confirm the result |
 

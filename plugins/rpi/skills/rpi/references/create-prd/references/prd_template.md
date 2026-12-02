@@ -9,15 +9,15 @@ repos:
 
 ## Problem to Solve
 
-<The user's problem, current experience, and need. Draft this first.>
+<The user's problem, current experience, and need.>
 
 ## Success
 
-<Leave empty initially. Record the agreed way to tell whether the change helps users.>
+<How we'll tell whether the change helps users.>
 
 ## Solution
 
-<Leave empty initially. Sum up the solution in a few sentences once the details below are drafted.>
+<Sum up the decisions below in a few sentences.>
 
 ## Solution Details
 

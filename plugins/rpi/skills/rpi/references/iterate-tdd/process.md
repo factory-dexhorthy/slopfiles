@@ -12,7 +12,7 @@ Read the selected TDD, relevant workflow documents, and named sources in full. R
 
 Use the user's feedback and find the decision it targets, or resume at the first decision the user hasn't reviewed. For a finished TDD with no feedback, offer a choice between revising it and exploring further technical questions.
 
-For a resumed review, get approval of system design before opening program design. Existing feedback can revise either section; changes to the architecture may also require the code shape to change.
+When either section is unfinished, draft it before handing the review back. Feedback can revise either section; changes to the architecture may also require the code shape to change.
 
 ## 3. Verify Current Behavior and Patterns
 
@@ -32,9 +32,9 @@ Use headers that state the finding or agreed behavior, short paragraphs, and vis
 
 ## 6. Continue or Review the Design
 
-At each section review, offer to open the document in VS Code, Cursor, or the user's preferred editor or browser.
+Offer to open the document in VS Code, Cursor, or the user's preferred editor or browser.
 
-For a continuing review, name the first decision the user hasn't reviewed. After a specific feedback change, hand control back to the user. Get approval for system design and then program design when finishing or revising those designs.
+For a continuing review, name the first decision the user hasn't reviewed. After a specific feedback change, hand control back to the user. Get the user's approval of the whole TDD when it's finished.
 
 ## 7. Read the Final-Answer Template and Respond
 

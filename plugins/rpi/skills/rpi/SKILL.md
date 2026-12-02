@@ -38,7 +38,7 @@ Update an existing document by default; create one when needed or requested. Whe
 
 ## Work With the User
 
-- Ask the user one question at a time, each with your recommendation.
+- Never walk the user through design questions one at a time. Draft the whole document first, each decision written as your proposal with its alternatives, then ask the user to review it from the top. Ask in chat only when you're blocked, one question with your recommendation.
 - Never use the AskUserQuestion tool (or any similar multiple-choice question tool) unless the user requests it. Ask in plain text instead.
 - Show options as pictures or as a diff of the plan.
 - Keep messages short and plain.
