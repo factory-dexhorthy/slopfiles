@@ -11,7 +11,7 @@ Writing guidelines for prose a person will read: responses, docs, READMEs, PR de
 - Do not omit critical information, but prefer brevity.
 - Use the real name for things: the code identifier, the user's own words, or a concise description or appositive. Don't make up labels like "the switch-back note".
 - Avoid nonce terms, and avoid cataphors with unclear antecedents or referents.
-- Never cite a bare decision number like D2. Say what it decided, and link its heading when you can: "[D2, comments stay in the browser](...)".
+- Never cite a bare identifier. Say what it is, and link to it: "[#4182, retry failed uploads](...)", not "#4182".
 - Don't say "it", "that", and similar words unless the referent is obvious. Prefer precision.
 
 ## Orwell's Rules for Writing
