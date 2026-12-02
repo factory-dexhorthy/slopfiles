@@ -68,24 +68,26 @@ For a component change:
 +    <SkillResultCard />
 ```
 
-For a file-layout change, such as a PR's code shape, start every added or changed line with `+` and every removed line with `-`, so the `diff` highlighting picks them out. Mark new or changed with `+` or `~` before the description:
+For a file-layout change, such as a PR's code shape, draw the tree with glyphs. Start every added or changed line with `+` and every removed line with `-`, so the `diff` highlighting picks them out. Mark new or changed with `+` or `~` before the description:
 
 ```diff
-  packages/api/src/schemas/
-+   task.ts                         ~ add an optional `dueDate` field
-  packages/server/src/
-+   tasks/reminders.ts
-+     scheduleReminder              ~ skip tasks without a due date
-+     cancelReminder                + clear the reminder when a task closes
-+   tasks/reminders.test.ts         + closed tasks get no reminder
-+   task-handler.ts                 ~ reject due dates in the past
--   legacy-reminders.ts               folded into tasks/reminders.ts
-+ apps/mobile/**/Generated/         ~ regenerate from task.ts
-  packages/web/src/tasks/
-+   TaskRow.tsx
-+     <TaskRow>                     ~ show the due date
--     <OverdueBadge>                  replaced by the overdue variant of <TaskStatus>
-+   locales/*/tasks.json            ~ add due date strings
+  apps/mobile/
++ └── **/Generated/                   ~ regenerate from task.ts
+  packages/
+  ├── api/src/schemas/
++ │   └── task.ts                     ~ add an optional `dueDate` field
+  ├── server/src/
++ │   ├── tasks/reminders.ts
++ │   │   ├── scheduleReminder        ~ skip tasks without a due date
++ │   │   └── cancelReminder          + clear the reminder when a task closes
++ │   ├── tasks/reminders.test.ts     + closed tasks get no reminder
++ │   ├── task-handler.ts             ~ reject due dates in the past
+- │   └── legacy-reminders.ts           folded into tasks/reminders.ts
+  └── web/src/tasks/
++     ├── TaskRow.tsx
++     │   ├── <TaskRow>               ~ show the due date
+-     │   └── <OverdueBadge>            replaced by the overdue variant of <TaskStatus>
++     └── locales/*/tasks.json        ~ add due date strings
 ```
 
 For a call-tree or call-stack change:
