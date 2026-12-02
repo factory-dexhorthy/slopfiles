@@ -115,7 +115,7 @@ YOUR_MESSAGE ON WHAT TO LOOK FOR OR BUILD
 ## Delegate Phases
 
 When handing a phase to another agent or session:
-- Give each phase its own fresh agent. Never let the agent that wrote the request or questions also run research.
+- If unstated, give each phase its own fresh agent, but for small work it's fine to have an agent that did the planning handle the implementation. Never let the agent that wrote the request or questions also run research.
 - Pass only the documents that phase may read (see the table below), plus the task directory and the phase name. Don't summarize the task, the user's goal, or what the user has or hasn't said.
 - Don't mention the request document, or that a desired change exists, to a research agent.
 
