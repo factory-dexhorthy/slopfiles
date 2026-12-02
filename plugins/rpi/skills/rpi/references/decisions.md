@@ -4,7 +4,7 @@ How to write the decisions in a design discussion, PRD, or TDD, and how to updat
 
 ## Order Decisions by What They Depend On
 
-List decisions from the most fundamental to the least, top down: product decisions first, then system architecture, then program design. Each one may depend only on decisions above it: D2 can build on D1, never on D3. Number them D1, D2, D3 so the user can point at one.
+List decisions from the most fundamental to the least, top down: product decisions and mockups first, then system architecture, then program design. Each one may depend only on decisions above it: D2 can build on D1, never on D3. Number them D1, D2, D3 so the user can point at one.
 
 Draft every decision before the user reviews, so the document tells the whole story. The user corrects it from the top instead of answering questions one by one.
 
