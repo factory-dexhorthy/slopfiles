@@ -116,6 +116,10 @@ To run it:
 
 When a slot opens, mark the PR ready whether or not the local risk check has finished.
 
+## Propose a Preview
+
+When a PR changes product behavior or UI, and the slice plan is far enough along that a person can use the change, propose a `/preview` comment on the PR to the user. Post it only after the user approves.
+
 ## Conversing Effectively with the user
 
 When referencing PRs in chat, always use as much context as you have, including review site links, slice numbering, pr number/link, and changed lines:
