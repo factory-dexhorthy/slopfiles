@@ -3,7 +3,7 @@ name: show-me
 description: Help the user understand the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts.
 ---
 
-Help the user understand the current topic of conversation visually. Skip the preamble and keep prose brief. Pick the smallest view that makes the key point clear.
+Help the user understand the current topic of conversation visually. Skip the preamble and keep prose brief. Pick the smallest view that makes the key point clear, and scale the views to the change. A small change needs one view. A large one, such as a PR with many files or 1,000+ lines, starts with its code shape (a file-layout diff tree of every changed area), then shows each major part in depth: a component tree for UI, a call tree for runtime flow, a pseudocode diff for logic. A single algorithm diff isn't enough for a large change.
 
 - Show logic or an algorithm as pseudocode:
 

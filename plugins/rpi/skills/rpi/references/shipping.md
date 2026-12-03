@@ -30,6 +30,7 @@ The user will tell you how many ready slots to keep. Default to 2.
 ## PR Format
 
 - PRs should follow references/prose.md and references/show-me.md closely - tight and concise, while following repo conventions for PR format
+- Every PR description, including one you add to someone else's PR, shows the code shape as a file-layout diff tree. A large PR also gets component and call trees for each major part, as `show-me.md` describes.
 - Include links on the first line `[TICKETID](link to ticket) | [PRD](...) | ...so on for tdd, slices, etc if linkable`
 - For PRs that are part of a large slice plan, include the slices outline near the top, with this slice in bold.
 - Unfurl this slice's siblings, root parent and all the root parent's children - do not unfurl every grandchild of the slice
