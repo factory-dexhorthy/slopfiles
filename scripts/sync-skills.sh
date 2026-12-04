@@ -1,10 +1,16 @@
 #!/usr/bin/env bash
-# Regenerates plugins/rpi/skills/dexmode/SKILL.md from rpi's SKILL.md.
-# dexmode has no references of its own: its $SKILLBASE points at the sibling rpi skill.
-# Plugin installs drop symlinks, so don't symlink rpi's files in.
+# Regenerates the skill files that are copies of another skill. Plugin installs
+# drop symlinks, so these are generated copies instead:
+# - rpi/references/prose.md is the body of prose/SKILL.md, without its frontmatter.
+# - dexmode/SKILL.md is rpi's SKILL.md under another name; its $SKILLBASE points
+#   at the sibling rpi skill, so it has no references of its own.
 set -euo pipefail
 root="$(cd "$(dirname "$0")/.." && pwd)"
 skills="$root/plugins/rpi/skills"
+
+awk 'NR==1 && /^---$/ {fm=1; next} fm && /^---$/ {fm=0; skip=1; next} fm {next} skip && /^$/ {skip=0; next} {skip=0; print}' \
+  "$skills/prose/SKILL.md" > "$skills/rpi/references/prose.md"
+
 mkdir -p "$skills/dexmode"
 perl -pe '
   s/^name: rpi$/name: dexmode/;
