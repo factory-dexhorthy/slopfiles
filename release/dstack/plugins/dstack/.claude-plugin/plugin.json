@@ -1,0 +1,19 @@
+{
+  "name": "dstack",
+  "description": "Research a change, work through its design, ship it in slices, and explain it visually",
+  "version": "0.1.0",
+  "author": {
+    "name": "dex"
+  },
+  "repository": "https://github.com/factory-dexhorthy/dstack",
+  "license": "MIT",
+  "skills": "./skills/",
+  "agents": [
+    "./agents/codebase-locator.md",
+    "./agents/codebase-analyzer.md",
+    "./agents/codebase-pattern-finder.md",
+    "./agents/web-search-researcher.md",
+    "./agents/outline-implementer-agent.md"
+  ],
+  "keywords": ["research", "design", "implementation", "skills"]
+}

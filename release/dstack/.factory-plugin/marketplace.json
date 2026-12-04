@@ -1,0 +1,16 @@
+{
+  "name": "dstack",
+  "description": "Dex's Droid skills for researching, designing, and shipping changes",
+  "owner": {
+    "name": "dex"
+  },
+  "plugins": [
+    {
+      "name": "dstack",
+      "description": "rpi and dexmode for research, design, and implementation, plus dr-showme and eval-showme for visual explanations",
+      "source": "./plugins/dstack",
+      "category": "productivity",
+      "tags": ["research", "design", "implementation", "visuals"]
+    }
+  ]
+}
