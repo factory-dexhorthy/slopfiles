@@ -7,7 +7,7 @@ description: Only use when the user explicitly invokes this skill by name.
 
 Help the user research a change, work through its design, and implement it. Follow their requested step, using the phase instructions below.
 
-`$SKILLBASE` means the `rpi` skill directory next to this one: `../rpi` relative to the directory containing this `SKILL.md`.
+`$SKILLBASE` means the directory containing this `SKILL.md`.
 
 `<rpi-invocation>` in templates means the host's skill command: `$dexmode` in Codex, `/dexmode` in Claude Code, or its plugin-qualified name when the host exposes one. Render next commands with that native invocation.
 

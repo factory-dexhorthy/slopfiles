@@ -21,7 +21,7 @@ droid plugin install rpi@slopfiles --scope user
 scripts/release-dstack.sh
 ```
 
-Plugin installs drop symlinks, so two files are generated copies. `dexmode/SKILL.md` is `rpi`'s `SKILL.md` under another name, and `rpi/references/prose.md` is the body of `prose/SKILL.md`. After editing either source, run `scripts/sync-skills.sh` and commit what it writes. The release script refuses to publish stale copies.
+Plugin installs drop symlinks, so two files are generated copies. `dexmode/` is a full copy of `rpi/` under another name, and `rpi/references/prose.md` is the body of `prose/SKILL.md`. After editing either source, run `scripts/sync-skills.sh` and commit what it writes. The release script refuses to publish stale copies.
 
 ## rpi fork
 
