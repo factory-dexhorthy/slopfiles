@@ -33,7 +33,7 @@ A PR is ready for review when:
 When a PR is ready but not approved, give the user a Slack message they can paste to request review, in a ```text block, with up to 3 PRs:
 
 ```text
-- [slice number](link to the review site heading) - short description - (+N / -M) - full PR url
+- [TICKETID - short description](Linear issue url) slice [slice number](link to the review site heading) - (+N / -M) - full PR url
 ```
 
 Leave out PRs with failing checks, open review findings, or automated review still running.
