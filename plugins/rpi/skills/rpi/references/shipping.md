@@ -103,7 +103,7 @@ After the polish pass, mark the PR ready if a slot is open. Otherwise it waits a
 
 ## Risk check
 
-The local risk check is optional. It only front-runs the repo's risk review for a PR that has to wait.
+Run the local risk check only on a draft PR. CI runs the risk review on every ready PR, so the local check only front-runs CI for a draft that waits because every ready slot is taken.
 
 - **A ready slot is open:** skip the local risk check. Mark the PR ready and let the repo's own risk review and review bot run on it.
 - **Every ready slot is taken and the PR waits as a draft in the queue:** run the local risk check while it waits, so it comes out of the queue with the findings already fixed. A clean risk check makes it more likely the PR merges without a human.
