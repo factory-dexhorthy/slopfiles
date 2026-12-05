@@ -72,6 +72,7 @@ The user will tell you how many ready slots to keep. Default to 2.
 
 - Don't add explicit blocking dependencies between steps; just file the issues.
 - Each PR names the issue it closes (for example "Closes ABC-123"), so merging closes it.
+- When you call `CreateTask` for a Linear issue, title the task `TICKETID: two-words: task title`, as in `AC-3211: request-review: ask for a review from the doc toolbar`.
 - Keep each issue's state in step with its PR: no PR, draft, in review, merged.
 - Update the tree when a slice is split, merged, or dropped.
 - For a flagged ship, file a last issue to remove the flag once it's on for everyone, as in `feature-flags.md`.
