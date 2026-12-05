@@ -9,11 +9,11 @@ repos:
 
 ## Summary of the Request
 
-<What the user wants to change.>
+<What the user wants to change, in one to three sentences. No sources, process notes, or code references.>
 
 ## Current State
 
-<Current user experience and behavior, grounded in the research.>
+<What users see and can do today, told as a short story with a view where it helps. No code references.>
 
 ## Desired End State
 

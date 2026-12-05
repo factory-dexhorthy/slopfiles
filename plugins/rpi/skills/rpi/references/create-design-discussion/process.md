@@ -32,7 +32,7 @@ Describe the current experience, desired result, scope, design, and existing pat
 
 Describe the current and desired experience in terms of what users see and can do. Use the technical decisions and patterns sections for code structure, source references, and implementation examples.
 
-Write every design choice under **Design**, following `decisions.md`. Go top down: product decisions and mockups, then system architecture, then program design. Ground each decision and its alternatives in the codebase. Write choices the user already settled the same way.
+Write every design choice under **Design**, following `decisions.md`. Go top down: product decisions and mockups, then system architecture, then program design. Ground each decision and its alternatives in the codebase, but keep code references out of the product decisions. Write choices the user already settled the same way.
 
 Use section headers that state the main point so the reader can understand the change by skimming them.
 

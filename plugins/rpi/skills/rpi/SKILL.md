@@ -66,6 +66,12 @@ Workflow document frontmatter includes `repos`, a list of zero or more repositor
 
 ## Review the Document
 
+Write a design discussion, PRD, or TDD as a story: one to three sentences, then a diagram, mockup, table, or code view, then the next one to three sentences. Cut wordy explanations, especially at the start. Open with the user's problem, not with sources, process notes, or caveats. Keep code references (paths, identifiers, line numbers) out until system architecture or program design; before that, say what people see and do.
+
+```diff
+- **Comment boxes** (new thread, reply, edit) are a plain Core UI v2 `TextArea`. `@` does nothing, and bodies render as plain text (`packages/component-library/src/doc-review/cardParts.tsx:135-156`).
++ Typing `@` in a comment does nothing, and comments show as plain text.
+```
 After writing or updating a workflow document, read `$SKILLBASE/references/prose.md` and `$SKILLBASE/references/show-me.md`, then review the document against both. For a design discussion, PRD, or TDD, also check its decisions against `$SKILLBASE/references/decisions.md`. Make it shorter, more visual, and easier for a person to digest: cut words and sections that do not earn their place, replace dense prose with the smallest view that makes the point, and keep each visual beside the short text it supports.
 
 ## Suggest the Next Step
