@@ -10,16 +10,7 @@ Write every reply and message following `prose.md` and `show-me.md`.
 
 Start every reply the agent posts on a PR, including fix, defer, and drop replies, with the small-text line `<sub>Written by $MODEL</sub>`, where `$MODEL` is the name of the model writing the reply (for example, `Claude Opus 4.5`), on its own line above the reply, so readers can tell it apart from a human's.
 
-When a `<factory-pr-autofix>` or other message brings a comment or review, add an `eyes` reaction to it on GitHub before you start on it:
-
-```bash
-# PR comment
-gh api -X POST repos/:owner/:repo/issues/comments/:id/reactions -f content=eyes
-# inline review comment
-gh api -X POST repos/:owner/:repo/pulls/comments/:id/reactions -f content=eyes
-# review (GraphQL only; :node_id is the review's node id)
-gh api graphql -f query='mutation { addReaction(input: {subjectId: ":node_id", content: EYES}) { subject { id } } }'
-```
+When a `<factory-pr-autofix>` or other message brings a comment or review, add an `eyes` reaction to it on GitHub before you start on it.
 
 For how to talk with the user, follow the Work With the User section in `SKILL.md`.
 
