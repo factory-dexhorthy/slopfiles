@@ -4,17 +4,17 @@ How to get each slice merged and reviewed. Plan the slices with `slicing.md` fir
 
 ## Keep Changes Small
 
-- Within a slice, design each PR so an automated risk reviewer can approve it alone: small, well tested, and away from startup and hot paths.
-- When a phase comes out too big, split it into numbered sub-PRs: 4.2.1, 4.2.2.
-- CI blocks code without a production caller. Make each sub-PR as small as possible. When its caller lands in a later sub-PR, mark the export with a `/** @public */` comment, which knip skips, as in `packages/common/src/api/organization/routing/index.ts`. Remove the tag in the PR that adds the caller.
-- aim for <300 lines of production code changed per PR, but this is a loose ceiling. some may be much smaller, and splitting may be so inconvenient as to justify going over.
+- Ship a slice as one PR by default. Split it only when it passes ~600 production lines.
+- Every PR is testable on its own: once it merges, someone can run it, or a test drives it through its real caller.
+- When you split, split by behavior, not by layer, so each sub-PR still runs (4.2.1, 4.2.2).
+- CI may block code without a production caller. When its caller lands in a later sub-PR, mark the export with a `/** @public */` comment, which knip skips, as in `packages/common/src/api/organization/routing/index.ts`. Remove the tag in the PR that adds the caller.
+- Aim for 200–600 production lines per PR.
 - Each PR carries its own tests for what it adds, so tests land with their code.
 - PR titles should include the slice number, if applicable, e.g. feat(cli): 4.2.1: ...
 
 ## Navigate Code Owners
 
-- Before opening each PR, check its files against `CODEOWNERS` on the base branch.
-- Put any code-owned change in its own smallest PR, before or after the main change, so the owner reviews only that piece.
+- Before opening each PR, check its files against `CODEOWNERS` on the base branch, so you know who will review it.
 
 ## Keep N Live PRs
 

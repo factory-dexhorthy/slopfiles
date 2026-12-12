@@ -28,9 +28,7 @@ Look for the smallest thing the user can ask for and watch happen. It often need
 
 Plan for the fewest lines of code and the fewest PRs between now and the next thing the user can test or demo. That's the measure for each slice and for the order of slices.
 
-A tangible slice may still ship as several PRs (`shipping.md`) when that makes review easier. Those PRs don't each need to be tangible, but together they land the slice, and nothing outside it rides along. Prefer a thinner slice over more PRs.
-
-Keep a code-owned change inside its slice, as its own commit, so the owner reviews only that commit. Give it its own PR only when the owner asks or the slice can't merge otherwise.
+A slice ships as one PR unless it's too big to review as one (`shipping.md`). Each PR it splits into still runs, and nothing outside the slice rides along. Prefer a thinner slice over more PRs.
 
 ## Call Out Plans That Delay the Result
 
