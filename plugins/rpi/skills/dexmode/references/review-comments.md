@@ -74,7 +74,7 @@ Tell the owning agent to:
 - Run lint, typecheck, unit tests, and the e2e spec locally, then push in one batch.
 - Reply on each fixed thread with the commit that fixes it, and resolve it.
 - Update the PR description and screenshots if anything visible changed.
-- Leave auto-merge off and report back with the new head SHA and the check results. Turn auto-merge back on once CI's risk review passes on the new head; don't run a local risk check on a ready PR.
+- Leave auto-merge off and report back with the new head SHA and the check results. Turn auto-merge back on once checks pass on the new head.
 
 ## Post Replies
 

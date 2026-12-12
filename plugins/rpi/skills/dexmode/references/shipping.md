@@ -99,23 +99,7 @@ Push once, then report back with the new head SHA.
 
 Send the simplify step again after each round of review fixes.
 
-After the polish pass, mark the PR ready if a slot is open. Otherwise it waits as a draft, and the risk check below applies.
-
-## Risk check
-
-Run the local risk check only on a draft PR. CI runs the risk review on every ready PR, so the local check only front-runs CI for a draft that waits because every ready slot is taken.
-
-- **A ready slot is open:** skip the local risk check. Mark the PR ready and let the repo's own risk review and review bot run on it.
-- **Every ready slot is taken and the PR waits as a draft in the queue:** run the local risk check while it waits, so it comes out of the queue with the findings already fixed. A clean risk check makes it more likely the PR merges without a human.
-- **The repo has no risk review:** skip it.
-
-To run it:
-
-1. The owning agent finishes the polish pass, with the PR still a draft.
-2. A fresh, read-only agent runs the risk assessment and code review without posting anything, then reports back.
-3. The owning agent fixes P0 and P1 findings. P2 and lower findings, and edge cases, go to the user before any fix, written as in Reply on P2 Threads in `review-comments.md`.
-
-When a slot opens, mark the PR ready whether or not the local risk check has finished.
+After the polish pass, mark the PR ready if a slot is open. Otherwise it waits as a draft.
 
 ## Propose a Preview
 
