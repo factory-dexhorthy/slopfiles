@@ -32,7 +32,7 @@ Before replying or fixing, for each comment:
 
 - Read the comment and the code it points at on the PR's current head.
 - Check whether this PR caused it or it already happens on the base branch. Check it yourself; don't just repeat what the review bot says. If you can't tell, say "unverified".
-- Work out the smallest fix and roughly how many lines it is.
+- Work out the smallest fix and roughly how many production lines it adds and removes.
 - For "unused code" and "function has no production caller" findings, check the slice plan. When a later slice calls it, mark the export `/** @public */` as in Keep Changes Small in `shipping.md`, reply with where it's used, such as "Used in [3.2.2](...) ([#1240](...)).", and resolve the thread. Otherwise treat it as a real finding.
 
 ## Reply on P2 Threads
@@ -44,7 +44,7 @@ Each reply, briefly, in this order:
 3. The fix as a diff of that same pseudocode.
 4. Whether this PR caused it (verified or unverified), and how likely it is to happen.
 5. A recommendation: fix it in this PR, defer it to a follow-up issue, or drop it.
-6. A last line, on its own, that gives the size and asks the reviewer to decide: "Estimated ~N production lines - fix, defer to follow-up issue, or drop?" Count only production lines added plus removed, not tests.
+6. A last line, on its own, that gives the size and asks the reviewer to decide: "Estimated ~+N / -M production lines - fix, defer to follow-up issue, or drop?" Count only production lines added and removed, not tests.
 
 No preamble and no extra options.
 
