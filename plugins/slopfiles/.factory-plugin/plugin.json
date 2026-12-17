@@ -1,10 +1,10 @@
 {
   "name": "slopfiles",
-  "description": "Dex's general-purpose skills: conjure-prd-mirror, dr-showme, eval-showme",
+  "description": "Dex's general-purpose skills: conjure-doc-mirror, dr-showme, eval-showme",
   "version": "0.1.0",
   "author": {
     "name": "dex"
   },
   "license": "MIT",
-  "keywords": ["prd", "conjure", "review", "mockups"]
+  "keywords": ["docs", "prd", "conjure", "review", "comments", "mockups"]
 }

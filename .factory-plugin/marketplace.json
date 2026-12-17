@@ -7,10 +7,10 @@
   "plugins": [
     {
       "name": "slopfiles",
-      "description": "General-purpose skills: conjure-prd-mirror, dr-showme, eval-showme",
+      "description": "General-purpose skills: conjure-doc-mirror, dr-showme, eval-showme",
       "source": "./plugins/slopfiles",
       "category": "productivity",
-      "tags": ["prd", "conjure", "review"]
+      "tags": ["docs", "prd", "conjure", "review", "comments"]
     },
     {
       "name": "rpi",
